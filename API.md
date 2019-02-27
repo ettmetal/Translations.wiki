@@ -2,7 +2,7 @@
 Represents the current state of the Translations API.
 
 ## Namespace
-- Ettmetal.Translations
+- [[Ettmetal.Translations]]
 
 ## Types
-- Il8n
+- [[Il8n]]
