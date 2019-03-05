@@ -2,6 +2,7 @@
 
 A list of ✨ features that we want Translations to have
 
+- Scripts for locale switching
 - Date/Time localization
 - Token support
 - Plurals support
